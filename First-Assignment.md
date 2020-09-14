@@ -2,7 +2,7 @@
 
 Android Apps
 
-**Introduction**
+## **Introduction**
 I will search and talk about the Android Apps and the process to upload them to the Google Store and how it's reviewed by Robot review instead of Human review like Apple INC.
 
 **Methodology**
