@@ -11,6 +11,3 @@
 **Future Work** : Try to find a way to move from robot to human review to get less useless apps in the play store
 
 **Reference** : IOS AND ANDROID STORES BOOK
-
-![Ios Vs Android](https://www.google.com/search?q=ios+vs+android+pic&rlz=1C1SQJL_frMA790MA790&source=lnms&tbm=isch&sa=X&ved=2ahUKEwimjLKzzOfrAhXLW80KHTv9AKoQ_AUoAnoECA0QBA&biw=1396&bih=686#imgrc=xiTVloRMDfibBM)
-
