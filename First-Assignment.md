@@ -1,13 +1,15 @@
+# Android Vs IOS Applications:
+
 **Abstract** : How Android Apps are made and what’s the difference with Ios apps 
 
-**Introduction** : I will search and talk about the Android Apps and the process to upload them to the Google Store and how it's reviewed by Robot review instead of Human review like Apple INC.
+**Introduction** :  I will search and talk about the Android Apps and the process to upload them to the Google Store and how it's reviewed by Robot review instead of Human review like IOS Does.
 
-**Methodology** : I did a research about how the devolopers work their apps in Play store for android phone and how can everyone upload his apps even it's not reviewed and full of Fails and erros because it's not reviewed by a human but it's reviewed by a Robot
+**Methodology** : I did a research about how the devolopers work their apps in Play store for android phones  and how can everyone upload his apps even it's not reviewed and that the application may be full of Fails and erros because it's not reviewed by a human but it's reviewed by a Robot.
 
-**Results** : I found the way to upload my apps within hours even they are just a pictures in a app or a useless thing.
+**Results** : I found the way to upload my apps within hours even they are just a picture in a application or a useless thing in the Play store but I couldn’t find a way to do it in the Apple store because when you upload an application to apple store it became a property of apple and that’s why it’s human reviewed.
 
-**CONCLUSION** : I conclude that Play store is like an open area for all types of devolopers to show their work and upload the apps they made
+**CONCLUSION** : I conclude that Play store is like an open area for all types of devolopers to show their work and upload the apps they made and that app store is kind of a closed area that push developers to make real and good applications.
 
-**Future Work** : Try to find a way to move from robot to human review to get less useless apps in the play store
+**Future Work** : Try to find a way to move from robot to human review to get less useless apps in the play store and this will push developers to work harder in their applications. 
 
-**Reference** : IOS AND ANDROID STORES BOOK
+**Reference** : IOS AND ANDROID STORES BOOK.
