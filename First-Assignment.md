@@ -6,7 +6,7 @@
 
 ## Introduction :<br>
 
-### I will search and talk about IOS and Android Operating Systems and how IOS and Android Apps are procced to be uploaded To the Play and APP store and how they are reviewed Before the Upload. <br>
+I will search and talk about IOS and Android Operating Systems and how IOS and Android Apps are procced to be uploaded To the Play and APP store and how they are reviewed Before the Upload. <br>
 
 ### WHAT IS IOS 
 IOS is a smartphone Operating system that was made by APPLE INC. for Iphone , Ipad , Ipod. Ios  operating system don't work in any Smartphone besides the one's Produced by APPLE iNC.<br>
