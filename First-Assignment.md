@@ -6,7 +6,7 @@
 
 ## **Introduction**: I will search and talk about the Android Apps and the process to upload them to the Google Store and how it's reviewed by Robot review instead of Human review like IOS Does. <br>
 
-###
+### WHAT IS IOS : IOS is a smartphone Operating system that was made by APPLE INC. for Iphone , Ipad , Ipod. Ios  operating system don't work in any Smartphone besides the one's Produced by APPLE iNC.
 
 ## **Methodology**: I did a research about how the developers work their apps in the Play store for android phones and how can everyone upload his apps even it's not reviewed and that the application may be full of Fails and errors because it's not reviewed by a human but it's reviewed by a Robot.<br>
 
