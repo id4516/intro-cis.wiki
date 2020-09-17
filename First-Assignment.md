@@ -14,6 +14,6 @@
 
 ## **CONCLUSION**: I conclude that the Play store is like an open area for all types of developers to show their work and upload the apps they made and that app store is kind of a closed area that pushes developers to make real and good applications.<br>
 
-**Future Work**: Try to find a way to move from robot to human review to get less useless apps in the play store and this will push developers to work harder in their applications. <br>
+## **Future Work**: Try to find a way to move from robot to human review to get less useless apps in the play store and this will push developers to work harder in their applications. <br>
 
-**Reference** : IOS AND ANDROID STORES BOOK.<br>
+## **Reference** : IOS AND ANDROID STORES BOOK.<br>
