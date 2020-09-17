@@ -2,9 +2,10 @@
 
 # Android Vs IOS Applications: <br>
 
-## Abstract : What Is android and IOS and what's the difference between their APP store <br>
+## Abstract <br>
+What Is android and IOS and what's the difference between their APP store <br>
 
-## Introduction :<br>
+## Introduction <br>
 
 I will search and talk about IOS and Android Operating Systems and how IOS and Android Apps are procced to be uploaded To the Play and APP store and how they are reviewed Before the Upload. <br>
 
