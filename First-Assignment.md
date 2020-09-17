@@ -2,7 +2,7 @@
 
 # Android Vs IOS Applications: <br>
 
-## **Abstract** : What Is android and IOS and what's the difference between their APP store <br>
+## Abstract : What Is android and IOS and what's the difference between their APP store <br>
 
 ## **Introduction**:<br>
 
