@@ -1,12 +1,18 @@
 ![Ios Vs Android](https://github.com/id4516/intro-cis/blob/master/Assignment%231/Documentation/IOS-vs-Android.png)<br>
 
-# Android Vs IOS Applications:<br>
+# Android Vs IOS Applications: <br>
 
 ## **Abstract** : How Android Apps are made and what’s the difference with Ios apps <br>
 
-## **Introduction**: I will search and talk about the Android Apps and the process to upload them to the Google Store and how it's reviewed by Robot review instead of Human review like IOS Does. <br>
+## **Introduction**: 
+
+### I will search and talk about IOS and Android Operating Systems and how IOS and Android Apps are procced to be uploaded To the Play and APP store and how they are reviewed Before the Upload. <br>
 
 ### WHAT IS IOS : IOS is a smartphone Operating system that was made by APPLE INC. for Iphone , Ipad , Ipod. Ios  operating system don't work in any Smartphone besides the one's Produced by APPLE iNC.
+
+### WHAT IS ANDROID : Android is a Smartphone Operating System Tat was made by Google Mostly and other Companies , Android is made for a lot of types of phones not like IOS that can only be used in APPLE Products. Android is like a modified version of linux which means that its an open software.
+
+### 
 
 ## **Methodology**: I did a research about how the developers work their apps in the Play store for android phones and how can everyone upload his apps even it's not reviewed and that the application may be full of Fails and errors because it's not reviewed by a human but it's reviewed by a Robot.<br>
 
