@@ -22,13 +22,14 @@ It's like an open space for devolopers to upload their works . It's robot review
 IOS APP store Is not like Android , First it's Human Reviewed Which means that Apple Have a Devoloppers section that check every application befire accepting it into the APP store While its approved it become APPLE INC Application and the devoloper don't have the right of the application anymore.<br>
 
 ## Methodology
-I did a research about how the developers work their apps in the Play store for android phones and how can everyone upload his apps even it's not reviewed and that the application may be full of Fails and errors because it's not reviewed by a human but it's reviewed by a Robot.<br>
+I did a research about how the developers work their apps in the Play store for android phones and how can everyone upload the application made.and that the application may be full of Fails and errors because it's not reviewed by a human but it's reviewed by a Robot.<br>
+But in the other Side IOS have a Human review system which mean applications are reviewed by Bunch of Apple Devolopers Before Accepting the application on the APP store.
 
 ## Results
 I found the way to upload my apps within hours even they are just a picture in an application or a useless thing in the Play store but I couldn’t find a way to do it in the Apple store because when you upload an application to apple store it became a property of apple and that’s why it’s human-reviewed.<br>
 
 ## CONCLUSION
-I conclude that the Play store is like an open area for all types of developers to show their work and upload the apps they made and that app store is kind of a closed area that pushes developers to make real and good applications.<br>
+I conclude that the Play store For Android is like more of an open area for all types of developers to show their work and upload the apps they made and that app store for IOS is kind of a closed area that pushes developers to make real and good applications.<br>
 
 ## Future Work
 Try to find a way to move from robot to human review to get less useless apps in the play store and this will push developers to work harder in their applications. <br>
