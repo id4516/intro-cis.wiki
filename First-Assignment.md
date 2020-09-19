@@ -1,19 +1,19 @@
-![Ios Vs Android](https://github.com/id4516/intro-cis/blob/master/Assignment%231/Documentation/IOS-vs-Android.png)<br>
-
 # Android Vs IOS Applications: <br>
 
+![Ios Vs Android](https://github.com/id4516/intro-cis/blob/master/Assignment%231/Documentation/IOS-vs-Android.png)<br>
+
 ## Abstract <br>
-What Is android and IOS and what's the difference between their APP store <br>
+What Is android and IOS Operating System and what's the difference between their APP stores <br>
 
 ## Introduction <br>
 
-I will search and talk about IOS and Android Operating Systems and how IOS and Android Apps are procced to be uploaded To the Play and APP store and how they are reviewed Before the Upload. <br>
+I will search and talk about IOS and Android Operating Systems and how IOS and Android Applications are procced to be uploaded To the Play and APP store and how they are reviewed Before the Upload. <br>
 
 ### WHAT IS IOS 
-IOS is a smartphone Operating system that was made by APPLE INC. for iPhone, Ipad, iPod. Ios  operating system doesn't work in any Smartphone besides the one's Produced by APPLE iNC.<br>
+IOS is a smartphone Operating system that was made by APPLE INC. for iPhone, Ipad, iPod. Ios  operating system doesn't work in any Smartphone besides the one's Produced  and owned by APPLE iNC.<br>
 
 ### WHAT IS ANDROID 
-Android is a Smartphone Operating System That was made by Google Mostly and other Companies, Android is made for a lot of types of phones, not like IOS that can only be used in APPLE Products. Android is like a modified version of Linux which means that its an open software.<br>
+Android is a Smartphone Operating System That was made by Google (Mostly) and other Companies, Android is made for a lot of types of smartphones, not like IOS that can only be used in APPLE Products. Android is like a modified version of Linux which means that its an open software.<br>
 
 ### How Android App Store Works 
 It's like an open space for developers to upload their works. It's robot reviewed and it's accepted within hours, The right of the app stays to the developers and any developers can upload his app that why we see that in the Android App Store there's a lot of useless application.<br>
@@ -37,4 +37,5 @@ I conclude that the Play store For Android is like more of an open area for all 
 Try to find a way to move from robot to human review to get less useless apps in the play store and this will push developers to work harder in their applications. <br>
 
 ## Reference
-IOS AND ANDROID STORES BOOK.<br>
+“Android (Operating System).” Wikipedia, Wikimedia Foundation, 16 Sept. 2020, en.wikipedia.org/wiki/Android_(operating_system). <br>
+“IOS 14.” Wikipedia, Wikimedia Foundation, 19 Sept. 2020, en.wikipedia.org/wiki/IOS_14. 
