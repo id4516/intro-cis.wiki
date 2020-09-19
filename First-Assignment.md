@@ -31,7 +31,7 @@ I found the way to upload my apps within hours even they are just a picture in a
 ## CONCLUSION
 I conclude that the Play store For Android is like more of an open area for all types of developers to show their work and upload the apps they made and that the app store for IOS is kind of a closed area that pushes developers to make real and good applications.<br>
 
-![https://github.com/id4516/intro-cis/blob/master/Assignment%231/Documentation/AndroidvsiOSresized-1.png](IOS ANDROID)
+![Android iphone](https://github.com/id4516/intro-cis/blob/master/Assignment%231/Documentation/AndroidvsiOSresized-1.png)
 
 ## Future Work
 Try to find a way to move from robot to human review to get less useless apps in the play store and this will push developers to work harder in their applications. <br>
