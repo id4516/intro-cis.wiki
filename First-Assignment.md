@@ -20,7 +20,7 @@ It's like an open space for developers to upload their works. It's robot reviewe
 
 ### How IOS App store Works 
 IOS APP store Is not like Android, First, it's Human Reviewed Which means that Apple Has a Devoloppers section that checks every application before accepting it into the APP store While it's approved it becomes APPLE INC Application and the developer doesn't have the right of the application anymore.<br>
-
+![App store Vs Play store](https://github.com/id4516/intro-cis/blob/master/Assignment%231/Documentation/google-play-ios.jpg)
 ## Methodology
 I researched how the developers work their apps in the Play store for android phones and how can everyone upload the application made.and that the application may be full of Fails and errors because it's not reviewed by a human but it's reviewed by a Robot.<br>
 But in the other Side IOS has a Human review system which means applications are reviewed by a Bunch of Apple Developers Before Accepting the application on the APP store.
@@ -30,6 +30,8 @@ I found the way to upload my apps within hours even they are just a picture in a
 
 ## CONCLUSION
 I conclude that the Play store For Android is like more of an open area for all types of developers to show their work and upload the apps they made and that the app store for IOS is kind of a closed area that pushes developers to make real and good applications.<br>
+
+![https://github.com/id4516/intro-cis/blob/master/Assignment%231/Documentation/AndroidvsiOSresized-1.png](IOS ANDROID)
 
 ## Future Work
 Try to find a way to move from robot to human review to get less useless apps in the play store and this will push developers to work harder in their applications. <br>
