@@ -1,7 +1,3 @@
-Link: https://github.com/id4516/intro-cis/wiki/First-Assignment
-Ismail Diyani
-Intro To cis
-
 # Android Vs IOS Applications : <br>
 
 ![Ios Vs Android](https://github.com/id4516/intro-cis/blob/master/Assignment%231/Documentation/IOS-vs-Android.png)<br>
